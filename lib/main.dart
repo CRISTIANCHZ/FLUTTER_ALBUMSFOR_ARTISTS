@@ -47,7 +47,7 @@ class _MyHomePageState extends State<MyHomePage> {
     _loadAudio();
 
     // Inicializar el controlador de video
-    _videoController = VideoPlayerController.asset('assets/video/AGRO_CRIS.mp4');
+    _videoController = VideoPlayerController.asset('');
     _initializeVideoPlayerFuture = _videoController.initialize();
   }
 
